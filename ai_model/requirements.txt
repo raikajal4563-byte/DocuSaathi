@@ -1,0 +1,10 @@
+# DocuSaathi ai_model/ — Python dependencies for predict.py
+# Install with: pip install -r requirements.txt --break-system-packages
+# (or inside a virtualenv, without the --break-system-packages flag)
+
+tensorflow>=2.16,<2.20
+opencv-python-headless>=4.9
+numpy>=1.26
+rapidfuzz>=3.6
+paddlepaddle>=2.6
+paddleocr>=2.7
